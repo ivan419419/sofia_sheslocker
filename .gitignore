@@ -1,0 +1,16 @@
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Banco de dados de testes locais
+*.db
+*.db-journal
+
+# Pastas de saída (Imagens geradas localmente)
+combinacoes_geradas/
+tiras/
+tiras_com_texto/
+
+# Arquivos ocultos do sistema Android
+.DS_Store
+.thumbnails/
